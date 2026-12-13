@@ -1,0 +1,4 @@
+dcsol_forgotusername_recover:
+    path: /forgot-username
+    defaults: { _controller: dcsol.forgotusername.controller:recover }
+    methods: [GET, POST]

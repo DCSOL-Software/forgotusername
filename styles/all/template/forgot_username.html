@@ -1,0 +1,8 @@
+<!-- INCLUDE overall_header.html -->
+<form action="{{ U_FU_ACTION }}" method="post" id="forgot_username">
+<div class="panel"><div class="inner"><div class="content">
+<h2>{{ lang('FU_TITLE') }}</h2>
+<fieldset><dl><dt><label for="email">{{ lang('EMAIL_ADDRESS') ~ lang('COLON') }}</label><br><span>{{ lang('FU_EXPLAIN') }}</span></dt><dd><input class="inputbox autowidth" type="email" name="email" id="email" size="25" maxlength="100" autocomplete="email" required autofocus></dd></dl>
+<dl><dt>&nbsp;</dt><dd><input type="submit" name="submit" class="button1" value="{{ lang('SUBMIT') }}"></dd></dl>{{ S_FORM_TOKEN }}</fieldset>
+</div></div></div></form>
+<!-- INCLUDE overall_footer.html -->

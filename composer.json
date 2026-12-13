@@ -1,0 +1,23 @@
+{
+    "name": "dcsol/forgotusername",
+    "type": "phpbb-extension",
+    "description": "Email account usernames to their registered email address.",
+    "version": "1.0.0",
+    "license": "GPL-2.0-only",
+    "authors": [
+        {
+            "name": "MikeFairbanks",
+            "homepage": "https://www.dcsol.com/software/phpbb/"
+        }
+    ],
+    "require": {
+        "php": ">=7.2"
+    },
+    "extra": {
+        "display-name": "Forgot My Username",
+        "soft-require": {
+            "phpbb/phpbb": ">=3.3.19,<3.4.0@dev"
+        }
+    },
+    "homepage": "https://www.dcsol.com/software/phpbb/forgotusername/"
+}

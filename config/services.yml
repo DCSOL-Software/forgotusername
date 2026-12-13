@@ -1,0 +1,9 @@
+services:
+    dcsol.forgotusername.listener:
+        class: dcsol\forgotusername\event\listener
+        arguments: ['@controller.helper', '@template', '@language', '@config']
+        tags:
+            - { name: event.listener }
+    dcsol.forgotusername.controller:
+        class: dcsol\forgotusername\controller\recover
+        arguments: ['@controller.helper', '@template', '@language', '@config', '@request', '@user', '@dbal.conn', '%core.root_path%', '%core.php_ext%', '%core.table_prefix%', '@log', '@ext.manager']

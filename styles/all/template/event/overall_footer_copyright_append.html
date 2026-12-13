@@ -1,0 +1,4 @@
+{% if U_FORGOT_USERNAME and S_DISPLAY_FULL_LOGIN and not S_ADMIN_AUTH %}
+<div id="dcsol-fu-link"><a href="{{ U_FORGOT_USERNAME }}">{{ lang('FU_LINK') }}</a></div>
+<!-- INCLUDEJS @dcsol_forgotusername/recover.js -->
+{% endif %}
